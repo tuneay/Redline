@@ -1,3 +1,5 @@
+![Redline](docs/screenshots/banner.webp)
+
 <div align="center">
 
 # Redline
@@ -13,8 +15,6 @@ Redline runs a focused five-question interrogation, separates evidence from assu
 ![Tests: 28 passing](https://img.shields.io/badge/tests-28%20passing-ff3b30?style=flat-square&labelColor=090909)
 
 </div>
-
-![Redline opening screen](docs/screenshots/redline-opening.jpg)
 
 ## Why Redline exists
 
@@ -51,6 +51,8 @@ The final report stays on the same conversation surface and ties its claims back
 - **Motion with purpose.** Every transition communicates state, continuity, or reading rhythm.
 
 ## Interface
+
+![Redline opening screen](docs/screenshots/redline-opening.jpg)
 
 ![Redline processing an idea](docs/screenshots/redline-processing.jpg)
 
